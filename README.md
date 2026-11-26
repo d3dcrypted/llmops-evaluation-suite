@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [d3dcrypted/llmops](https://github.com/d3dcrypted/llmops), in the [`evaluation-suite/`](https://github.com/d3dcrypted/llmops/tree/main/evaluation-suite) directory, together with the rest of the stack. This repository is archived and stays readable.
+
 # LLMOps Evaluation Suite
 
 A lightweight starting point for repeatable evaluation of prompts, models, and retrieval systems. It defines a provider-neutral case format and produces machine-readable results suitable for CI.
